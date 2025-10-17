@@ -28,5 +28,5 @@ with open(file_name, "w", encoding="utf-8") as file:
         except sr.UnknownValueError:
             print("❌ Could not understand audio. Please try again.")
         except KeyboardInterrupt:
-            print("\n🛑 Recording stopped. Transcript saved to:", file_name)
+            print("\n Recording stopped. Transcript saved to:", file_name)
             break
